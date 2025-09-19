@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">BMI Calculator</string>
+    <string name="enter_your_name">Enter your weight</string>
+    <string name="enter_your_heightFt">Enter your height(In feet)</string>
+    <string name="enter_your_heightInch">Enter your height(In Inch)</string>
+    <string name="calculate_bmi">Calculate BMI</string>
+    <string name="result">Result</string>
+</resources>
